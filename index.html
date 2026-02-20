@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StartSmart Elite</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #000814, #001d3d);
+    color: #e6f1ff;
+    line-height: 1.8;
+}
+
+header {
+    text-align: center;
+    padding: 80px 20px;
+    background: #000000;
+    border-bottom: 2px solid #00b4ff;
+}
+
+header h1 {
+    font-size: 3em;
+    color: #00b4ff;
+    text-shadow: 0 0 20px #00b4ff;
+}
+
+section {
+    padding: 60px 10%;
+}
+
+h2 {
+    color: #00b4ff;
+    margin-bottom: 20px;
+}
+
+.card {
+    background: #0f172a;
+    padding: 30px;
+    margin: 25px 0;
+    border-radius: 12px;
+    border: 1px solid #00b4ff;
+    box-shadow: 0 0 20px rgba(0,180,255,0.15);
+}
+
+button {
+    background: #00b4ff;
+    color: black;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: white;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border-radius: 6px;
+    border: none;
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    background: black;
+    border-top: 2px solid #00b4ff;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>StartSmart Elite</h1>
+<p>The Complete Blueprint for Launching and Scaling a Successful Business</p>
+</header>
+
+<section>
+<h2>🚀 Step-By-Step Business Launch Guide</h2>
+
+<div class="card">
+<p><strong>Step 1: Identify a Real Problem.</strong>  
+Every successful business begins with solving a genuine problem. Instead of chasing trends, focus on identifying gaps in the market. Study your community, observe frustrations, and look for unmet needs.</p>
+
+<p><strong>Step 2: Validate Your Idea.</strong>  
+Before investing money, test your concept. Survey potential customers, run small trials, or create a simple version of your product. Validation reduces risk and increases confidence.</p>
+
+<p><strong>Step 3: Build a Business Model.</strong>  
+Define how you will generate revenue, manage expenses, and deliver value. Outline pricing, cost structure, and your target market.</p>
+
+<p><strong>Step 4: Register and Structure Your Business.</strong>  
+Choose a legal structure, obtain permits, and set up financial systems. Keeping business finances separate is essential for growth.</p>
+
+<p><strong>Step 5: Market Strategically.</strong>  
+Develop a clear brand identity. Use social media, networking, and digital marketing to reach your audience consistently.</p>
+</div>
+</section>
+
+<section>
+<h2>📊 Revenue Projection Tool</h2>
+<div class="card">
+<input type="number" id="price" placeholder="Price per product/service">
+<input type="number" id="customers" placeholder="Customers per month">
+<button onclick="calculateRevenue()">Calculate</button>
+<p id="revenueResult"></p>
+</div>
+</section>
+
+<section>
+<h2>🧠 SWOT Analysis Builder</h2>
+<div class="card">
+<textarea id="strengths" placeholder="List your strengths"></textarea>
+<textarea id="weaknesses" placeholder="List your weaknesses"></textarea>
+<textarea id="opportunities" placeholder="List opportunities"></textarea>
+<textarea id="threats" placeholder="List threats"></textarea>
+<button onclick="generateSWOT()">Generate Summary</button>
+<p id="swotOutput"></p>
+</div>
+</section>
+
+<section>
+<h2>🎯 Mentor Insights</h2>
+
+<div class="card">
+<h3>Stephanie Brantley — Coffee Business Owner</h3>
+<p>Stephanie emphasized resilience and creating welcoming environments. She shared that consistency and adaptability are essential for long-term sustainability. According to her, entrepreneurs should start before they feel fully ready and learn through action.</p>
+</div>
+
+<div class="card">
+<h3>Ector Casas — Event Planning Entrepreneur</h3>
+<p>Ector highlighted communication and reputation as foundational pillars. He stressed the importance of building systems early and focusing on delivering memorable value rather than chasing short-term profits.</p>
+</div>
+</section>
+
+<section>
+<h2>📝 Mini Business Plan Generator</h2>
+<div class="card">
+<input type="text" id="bizName" placeholder="Business Name">
+<textarea id="bizMission" placeholder="Mission Statement"></textarea>
+<textarea id="targetMarket" placeholder="Target Market"></textarea>
+<button onclick="generatePlan()">Generate Business Plan Summary</button>
+<p id="planOutput"></p>
+</div>
+</section>
+
+<section>
+<h2>📬 Contact & Networking</h2>
+<div class="card">
+<p>Email: abraahamm26@gmail.com</p>
+<p>Instagram: YaikoUmino</p>
+<p>Networking and mentorship are critical for growth. Reach out, connect, and continuously learn from experienced entrepreneurs.</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 StartSmart Elite | Built for Future Entrepreneurs</p>
+</footer>
+
+<script>
+function calculateRevenue(){
+let price = document.getElementById("price").value;
+let customers = document.getElementById("customers").value;
+let revenue = price * customers;
+document.getElementById("revenueResult").innerText =
+"Projected Monthly Revenue: $" + revenue;
+}
+
+function generateSWOT(){
+let s = document.getElementById("strengths").value;
+let w = document.getElementById("weaknesses").value;
+let o = document.getElementById("opportunities").value;
+let t = document.getElementById("threats").value;
+
+document.getElementById("swotOutput").innerText =
+"Based on your SWOT analysis, focus on leveraging your strengths (" + s +
+") to capitalize on opportunities (" + o +
+") while addressing weaknesses (" + w +
+") and preparing for threats (" + t + ").";
+}
+
+function generatePlan(){
+let name = document.getElementById("bizName").value;
+let mission = document.getElementById("bizMission").value;
+let market = document.getElementById("targetMarket").value;
+
+document.getElementById("planOutput").innerText =
+name + " is a business designed to serve " + market +
+". Its mission is: " + mission +
+". By focusing on strategic growth and strong customer relationships, this business aims to build sustainable long-term success.";
+}
+</script>
+
+</body>
+</html>
